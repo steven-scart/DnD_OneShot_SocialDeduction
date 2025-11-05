@@ -1,28 +1,19 @@
----
-title: The Grimoire
-updated: 2025-11-02 20:41:54Z
-created: 2025-11-02 16:12:23Z
-latitude: 18.56993610
-longitude: 73.85064270
-altitude: 0.0000
----
-
 # Evil
 ## The Imp
 **Public Identity**: Mayor Garp, the beloved town leader.
 
 **Character Sketch (Public Persona)**: Garp is the town's rock. He's paternal, charismatic, and projects an aura of "grieving but strong" leadership. He seems shaken by the Storyteller's murder but is trying to hold it together for his people. He's hired the PCs because he is "overwhelmed" and "needs their expertise" to solve this, painting himself as a desperate but competent quest-giver.
 
-**Motive & Relationships (The Real Story)**: His grief is a performance. He is the Imp. He has a deal with the devil to resurrect his wife.The Storyteller was his first kill. His goal is to complete the 3-day ritual by sacrificing two more key NPC each night. When the ritual is complete, he will shed his human form and "awaken his beastly powers".
+**Motive & Relationships (The Real Story)**: His grief is a performance. He is the Imp. He has a deal with the devil to resurrect his wife.The Storyteller was his first kill. His goal is to complete the 3-day ritual by sacrificing '*n*' more key NPC each night. When the ritual is complete, he will shed his human form and "awaken his beastly powers".
 
-**Clue / D&D Hook**:
+**Clue / Hook**:
 The Quest Giver: He's the one who assembles the party, offers them gold, and sets them on the investigation. "Find this... thing... that has brought this darkness to our home. I am putting the town's full faith in you."
 
 The Misdirection: He will use his authority to subtly frame others. He'll agree with Ned (Soldier) that Mira (Fortune Teller) is "a dabbler in dark arts." He will use Alfred (Butler) as a "stone wall," ordering him to prevent the party from searching the manor.
 
 ?? The Minion's Contact: The evil PC Minion(s) know he is the Demon.
 
-The Climax: When the party finally accuses him, his polite facade shatters. "Fools! You didn't stop the ritual... you were the distraction it needed. Now, you will be the first to witness my ascension!" He then transforms for the final boss fight.
+The Climax: When the party finally accuses him, his polite facade shatters. "Fools! You didn't stop the ritual... you were the distraction it needed. Now, you will be the first to witness my ascension!" He then transforms for the final boss fight. **REWRITE CLIMAX**
 
 # Good NPCs
 ## Washerwoman
@@ -32,7 +23,7 @@ The Climax: When the party finally accuses him, his polite facade shatters. "Foo
 
 **Motive & Relationships**: Her core motive is to restore order. She trusts the Mayor implicitly and will defend him. Her dislike for Fen Lung (Chef) is because he's a cynic who "drags everyone into the mud," which she sees as disloyal to the grieving town.
 
-**Clue / D&D Hook**: This is the "Washerwoman" clue. She saw something but misinterpreted it. "It's awful, just awful. The night of the murder, I saw that ruffian Grog the Blacksmith go into the Mayor's manor... but it was Alfred the Butler who came out an hour later! What were they plotting?"
+**Clue / Hook**: This is the "Washerwoman" clue. She saw something but misinterpreted it. "It's awful, just awful. The night of the murder, I saw that ruffian 'X Person' go into the Mayor's manor... but it was 'Y Person' who came out an hour later! What were they plotting?"
 
 ## Librarian
 **Public Identity**: Mr. Babinsky, the town historian and librarian.
@@ -41,7 +32,7 @@ The Climax: When the party finally accuses him, his polite facade shatters. "Foo
 
 **Motive & Relationships**: He just wants to be left alone to his research. He's annoyed by everyone.
 
-**Clue / D&D Hook**: He has the main lore. His "price" isn't gold. "Find what's going on? Preposterous. I'm busy. However... if you were to retrieve my copy of 'Fiends of the Old World,' which that oaf Ned (Soldier) 'borrowed' and never returned, I might have time for you."
+**Clue / Hook**: He has the main lore. His "price" isn't gold. "Find what's going on? Preposterous. I'm busy. However... if you were to retrieve my copy of 'Fiends of the Old World,' which that oaf Ned (Soldier) 'borrowed' and never returned, I might have time for you." "REWRITE SIDEQUEST"
 
 ## Chef
 **Public Identity**: Fen Lung, the cynical and brilliant owner of the town's only eatery.
@@ -50,9 +41,9 @@ The Climax: When the party finally accuses him, his polite facade shatters. "Foo
 
 **Motive & Relationships**: He respects competence and nothing else. He hates Alfred (Butler) because Alfred is all "proper" and "fake." Fen Lung's "shit on everyone" attitude is his way of testing people.
 
-**Clue / D&D Hook**: This is the "Chef" clue. "You want to know who's in on it? Fine. I was up late prepping for the festival. I saw... a pair... two people, working together, whispering by the well. Looked like they were exchanging something. I know there's at least two of 'em."
+**Clue / Hook**: This is the "Chef" clue. "You want to know who's in on it? Fine. I was up late prepping for the festival. I saw... a pair... two people, working together, whispering by the well. Looked like they were exchanging something. I know there's at least two of 'em." [Tells you the number of bad NPCs alive]
 
-*(His "Ghost Chilli" quest is the price. "Find me a Ghost Chilli from the old crypt, and I'll tell you what I know. And I'll make you a stew that'll make you see God.")*
+*(His "Ghost Chilli" quest is the price. "Find me a Ghost Chilli from the old crypt, and I'll tell you what I know. And I'll make you a stew that'll make you see God.")* 'REWRITE SIDEQUEST'
 
 ## Fortune Teller
 **Public Identity**: Mira, the town mystic.
@@ -61,7 +52,7 @@ The Climax: When the party finally accuses him, his polite facade shatters. "Foo
 
 **Motive & Relationships**: She is busy trying to find a future where she survives. She's packing to leave town.
 
-**Clue / D&D Hook**: This is the "Red Herring" ping. Her "price" is protection. "Get me out of this town! Get me past the gates, and I'll perform one last reading. It's the only way."
+**Clue / Hook**: This is the "Red Herring" ping. Her "price" is '??'. "DO THE SIDEQUEST and I'll perform one last reading. It's the only way."
 
 *(If they help her, she will perform her ritual. She "pings" on Ned (Soldier). "The spirits shriek at him! He is marked by the demon!" This is false. The Soldier's zealous, aggressive nature makes him register as a threat.)*
 
@@ -72,13 +63,15 @@ The Climax: When the party finally accuses him, his polite facade shatters. "Foo
 
 **Motive & Relationships**: He just wants to do his job. He's a neutral observer.
 
-**Clue / D&D Hook**: He provides two crucial clues.
+**Clue / Hook**: He provides two crucial clues.
 About the Murder: "I buried the Storyteller. It wasn't a knife. The body was... scorched. From the inside. Smelled of sulfur. That's demon-work, plain and simple."
 About the Mayor's Wife: (He doesn't know she's dead). "The Mayor's wife? Died? Nonsense. The Mayor told me she was cured and sent to the coast to recover. I never buried a body." (This is a direct contradiction to the Mayor's public story of "grieving his dead wife").
+"MAYBE WRITE A SIDEQUEST OR MORE LORE"
 
 ## Virgin
-**Public Identity**: Mary
+**Public Identity**: Mary 'Mayor's beloved daughter'
 Reserve Character
+[SHE COULD BE THE ONE TO CALL FOR OUTSIDE HELP, SHE IS ALWAYS CLOSED INSIDE THE MANOR]
 
 ## Soldier
 **Public Identity**: Ned, the over-zealous town protector.
@@ -87,14 +80,14 @@ Reserve Character
 
 **Motive & Relationships**: He's furious the Mayor hired the party, seeing it as a slight. He wants to solve the case first. He's convinced Mira (Fortune Teller) is the demon. "She's a witch! She dabbles in dark arts! She summoned it!"
 
-**Clue / D&D Hook**: He's a source of conflict. He will actively mislead the party if they trust him. "I've been investigating. All my leads point to the old mill. You check it out. I've got... other business." (He's sending them on a wild goose chase while he goes to search Mira's tent).
+**Clue / Hook**: He's a source of conflict. He will actively mislead the party if they trust him. "I've been investigating. All my leads point to the old mill. You check it out. I've got... other business." (He's sending them on a wild goose chase while he goes to search Mira's tent).
 
 ## Butler + Recluse
 **Character Sketch**: He is the very picture of a "stiff upper lip." He is desperately trying to maintain normalcy ("dinner is at 8") while the world is ending. He's terrified but shows only disapproval and disdain. "Please, adventurers, do not track mud on the carpet. The Mayor is... indisposed."
 
 **Motive & Relationships**: His loyalty to the Mayor's family is his prison. He knows something is wrong with his master, but he will not betray him. He will lie by omission to protect the family.
 
-**Clue / D&D Hook**: This is the Recluse mechanic. He registers as Evil to any D&D detection ability (like a Paladin's Divine Sense).
+**Clue / Hook**: This is the Recluse mechanic. He registers as Evil to any D&D detection ability.
 
 *(DM Secret: He's not evil. He's complicit. He's been hiding the Mayor's Wife's real body in the wine cellar, which the Mayor is using as part of the ritual. The dark magic has stained Alfred's aura.) He fears Mira because it's an easy scapegoat.*
 
@@ -106,7 +99,7 @@ Reserve Character
 
 **Motive & Relationships**: She is a secret Cultist who worships the Imp (Mayor). She is his eyes and ears.
 
-**Clue / D&D Hook**: This is the Spy mechanic. She registers as Good to all detection magic (the Mayor gave her an amulet). She will report everything the party says in the town hall back to the Mayor. A clever Minion PC can slip her a note. 
+**Clue / Hook**: This is the Spy mechanic. She registers as Good to all detection magic (the Mayor gave her an amulet). She will report everything the party says in the town hall back to the Mayor.
 
 ## Scarlet Woman
 **Public Identity**: Billu, the charismatic town barber.
@@ -115,7 +108,7 @@ Reserve Character
 
 **Motive & Relationships**: He's a simple Mercenary. The Mayor pays him handsomely in gold to be his "fixer."
 
-**Clue/D&D Hook**: Will complete the Mayor's mission upon his death.
+**Clue/ Hook**: Will complete the Mayor's mission upon his death.
 
 # Secret Roles
 ## Investigator

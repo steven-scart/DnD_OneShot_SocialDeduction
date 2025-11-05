@@ -1,12 +1,3 @@
----
-title: The Story
-updated: 2025-11-02 21:01:07Z
-created: 2025-11-02 16:20:07Z
-latitude: 18.56993610
-longitude: 73.85064270
-altitude: 0.0000
----
-
 # The Start
 You arrive at the town of Ravenswood Bluff.
 >"You've arrived in the town of Ravenswood Bluff at the worst possible time. The town is in a panic. You're all standing in the central square, staring up at the town's massive clocktower. A body is impaled on the giant hour hand, dripping blood onto the cobblestones below. The victim, you've been told, was the local storyteller.
